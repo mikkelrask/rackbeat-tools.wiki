@@ -7,10 +7,10 @@ The `RB-Toolbox` is an entrypoint for the most common actions, that are typicall
 
 ### Table of Contents:
 - Getting started: 
-- - [Before installing](./prerequisites)
-- - [Setup/Installing dependencies](./setup)
+- - [Before installing](prerequisites)
+- - [Setup/Installing dependencies](setup)
 - Prepare
-- - [API Keys](./api)
+- - [API Keys](api)
 - - [Import Files](./import)
 - - [`.env` - environment file](./environment-file)
 - [RB-Toolbox](./rb-toolbox)
