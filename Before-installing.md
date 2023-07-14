@@ -19,7 +19,7 @@ Note! This step is only needed if you are using a) Microsoft Windows and b) the 
 
 For further information about the Microsoft Powershell Execution Policy please see here: https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy?view=powershell-7.3
 
-## Git
+## What is Git, and how do I install? 
 Git is a distributed version control system that helps manage and track changes to files in a software development project. It allows multiple developers to collaborate on a project by providing a way to merge and synchronize changes made by different contributors. Installing Git provides the necessary tools and commands to work with version control repositories, such as cloning, branching, committing, and pushing changes to a remote repository.
 
 And Git is how we are going to download/clone `rackbeat-tools`, and each time the `RB-Toolbox`-file is executed, the repository will automatically pull all potential updates/changes. 
@@ -31,4 +31,4 @@ And that was it!
 
 Well, almost! Close down your terminal now, if you haven't done so already. For the newly set execution policy to be active, the terminal session must be restarted.
 
->> Continue to **[Installing `rackbeat-tools`](/installing-rackbeat-tools)**
+>> Continue to **[Installing `rackbeat-tools`](installing-rackbeat-tools)**
