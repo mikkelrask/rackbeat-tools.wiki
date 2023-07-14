@@ -7,7 +7,7 @@ The `RB-Toolbox` is an entrypoint for the most common actions, that are typicall
 
 ### Table of Contents:
 - Getting started: 
-- - [Before installing](prerequisites)
+- - [Before installing](prerequisite)
 - - [Setup/Installing dependencies](setup)
 - Prepare
 - - [API Keys](api)
