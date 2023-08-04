@@ -1,6 +1,6 @@
 Here you'll find all the in's and out's, the how-to's, do's and dont's, for the different tools in the toolbox. 
 
-### Wiki table of contents: 
+### Table of contents: 
 - [Getting started](Before-installing)
 - [Setup/Installing dependencies](setup)
 - Prepare before each use
@@ -17,3 +17,5 @@ Here you'll find all the in's and out's, the how-to's, do's and dont's, for the 
 - [Update products (Bulk/CSV)](./update-product-bulk)
 - [Update A Products Product Group (Bulk/CSV)](./update-products-product-group)
 - [Unbook Invoice](./unbook-invoice) 
+- [Delete contacts in E-conomic (Bulk/CSV)](./bulk-delete-contacts-in-e-conomc)
+- [CSV To XML converter (Exported products)](./CSV-To-XML-converter-(for-exported-products))
