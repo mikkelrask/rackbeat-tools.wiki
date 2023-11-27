@@ -21,3 +21,10 @@ Do note that the operator used in this action is just the `>` greater than sign 
 
 The code almost speaks for itself in the screenshot:
 ![Notice how its basicly like reading "if the unit number is greater than 12" ](/img/operator.png)
+
+## Execute the script
+Finally you are able to simply execute the script, and let Python do the hard work!
+```
+py bulk-delete-unit-types.py >> unit-delete.log
+``` 
+from your Powershell Terminal, and the tool will chuck away. The `>> unit-delete.log` I added at the end, is mandatory and does block the output in the actual termial, but leaves you with a new file: `unit-delete.log` which will verify all actions, and errors. Great in situations where it's left unattended, or has MANY calls to go through!
