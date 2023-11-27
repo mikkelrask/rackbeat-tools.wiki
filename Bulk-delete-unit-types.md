@@ -15,16 +15,18 @@ So it's extra important to be careful since we're talking deletion in this one! 
 ## Set the min_unit_id
 So like mentioned this script is currently set up to request a delete for all unit's with `number` higher than `min_unit_id`. 
 The value of this, is set in the fourth line of the file, where it's defaulted to 12.
-![Line 4 - min_unit_id](/img/min-unit-id.png)
+![Line 4 - min_unit_id](https://github.com/mikkelrask/rackbeat-tools/blob/main/img/min-unit-id.png)
 
 Do note that the operator used in this action is just the `>` greater than sign - on line 14 you are able to change this to `>=` (greater than or equal to), `<` (smaller than), `<=` (smaller than or equal to) or to match the number specifically with `=`. 
 
-The code almost speaks for itself in the screenshot:
-![Notice how its basicly like reading "if the unit number is greater than 12" ](/img/operator.png)
+The code almost speaks for itself in the screenshot _If number is larger than other number, delete that guy_:
+![Notice how its basicly like reading "if the unit number is greater than 12" ](https://github.com/mikkelrask/rackbeat-tools/blob/main/img/operator.png)
 
 ## Execute the script
-Finally you are able to simply execute the script, and let Python do the hard work!
+Finally you are able to simply execute the script, and let Python do all the hard work!
 ```
 py bulk-delete-unit-types.py >> unit-delete.log
 ``` 
 from your Powershell Terminal, and the tool will chuck away. The `>> unit-delete.log` I added at the end, is mandatory and does block the output in the actual termial, but leaves you with a new file: `unit-delete.log` which will verify all actions, and errors. Great in situations where it's left unattended, or has MANY calls to go through!
+
+I am unsure how long this would have taken through the UI, but deleting all ~1300 unit types (from our scenario) manually would have been a boring day at work, thats for sure.
