@@ -1,7 +1,7 @@
 Here you'll find all the in's and out's, the how-to's, do's and dont's, for the different tools in the toolbox. 
 
 ### Table of contents: 
-- [Getting started](Before-installing)
+- [Getting started](1.-Before-installing)
 - [Setup/Installing dependencies](setup)
 - Prepare before each use
 - - [API Keys](api)
