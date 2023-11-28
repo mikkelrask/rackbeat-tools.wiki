@@ -1,12 +1,12 @@
 Here you'll find all the in's and out's, the how-to's, do's and dont's, for the different tools in the toolbox. 
 
 ### Table of contents: 
-- [Getting started](1.-Before-installing)
-- [Setup/Installing dependencies](setup)
-- Prepare before each use
-- - [API Keys](api)
-- - [Import Files](./import)
-- - [`.env` - environment file](./environment-file)
+- [Getting started](https://github.com/mikkelrask/rackbeat-tools/wiki/0.-Before-installing)
+- [Setup/Installing dependencies](https://github.com/mikkelrask/rackbeat-tools/wiki/1.-Install-needed-programs-and-dependencies)
+- [Prepare before each use](https://github.com/mikkelrask/rackbeat-tools/wiki/2.-Prepare-your-environment-file-(%60.env%60))
+- - [API Keys](https://github.com/mikkelrask/rackbeat-tools/wiki/2.-Prepare-your-environment-file-(%60.env%60)#create-api-keybearer-token-
+- - [`.env` - environment file](https://github.com/mikkelrask/rackbeat-tools/wiki/2.-Prepare-your-environment-file-(%60.env%60)#add-api-key-to-your-environment-file)
+- - [Import Files](https://github.com/mikkelrask/rackbeat-tools/wiki/2.-Prepare-your-environment-file-%28%60.env%60%29/_edit#set-up-csv-import-file)
 - [RB-Toolbox](./rb-toolbox)
 - Create: 
 - - [Products (Bulk/CSV)](./create-product-bulk)
